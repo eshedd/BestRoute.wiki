@@ -25,9 +25,9 @@ shows BEST ROUTE
 ## Views
 - login/sign up
 - home page
-  -- new button
+  - new button
 - New
-  -- has map view
+  - has map view
 
 
 ## Routes
