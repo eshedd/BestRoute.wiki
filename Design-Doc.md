@@ -12,12 +12,12 @@ shows BEST ROUTE
 # Technical
 ## Models
 - User 
--- name
--- phone number
--- destination (address)
+  -- name
+  -- phone number
+  -- destination (address)
 - Trip
--- time
--- final/end destination
+  -- time
+  -- final/end destination
 
 
 #### Extra
@@ -25,9 +25,9 @@ shows BEST ROUTE
 ## Views
 - login/sign up
 - home page
--- new button
+  -- new button
 - New
--- has map view
+  -- has map view
 
 
 ## Routes
