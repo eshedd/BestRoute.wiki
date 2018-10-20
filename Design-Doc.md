@@ -28,17 +28,29 @@ shows BEST ROUTE
   - new button
 - New
   - has map view
+- Trip
+  - see old trip
 
 
 ## Routes
-home
-/new
-/trip/:trip_id
+- home
+  - GET `/`
+- Login
+  - POST `../login`
+- Sign Up
+  - POST `../users/new`
+- New Trip
+  - GET `../trip/:trip_id`
+  - POST `../trip/new`
 
-
+### Extra
 delete feature
 
 
 ## Other
 - Google Maps API
+- MongoDB
+- mLab
+- Express
+- Bootstrap?
 
