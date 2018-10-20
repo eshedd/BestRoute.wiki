@@ -6,18 +6,38 @@ BestRoute is for any commuters - students and adults.
 
 ## Experience
 A user goes onto the website and inputs where they are going and what time they have to be there. BestRoute then sends them a message/push notification for when they should leave.
+extra:
+shows BEST ROUTE
 
 # Technical
 ## Models
 - User 
--- destination
+-- name
+-- phone number
+-- destination (address)
+- Trip
+-- time
+-- final/end destination
+
 
 #### Extra
 
 ## Views
+- login/sign up
+- home page
+-- new button
+- New
+-- has map view
 
 
 ## Routes
+home
+/new
+/trip/:trip_id
+
+
+delete feature
+
 
 ## Other
 - Google Maps API
