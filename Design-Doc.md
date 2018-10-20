@@ -12,12 +12,12 @@ shows BEST ROUTE
 # Technical
 ## Models
 - User 
-  -- name
-  -- phone number
-  -- destination (address)
+  - name
+  - phone number
+  - destination (address)
 - Trip
-  -- time
-  -- final/end destination
+  - time
+  - final/end destination
 
 
 #### Extra
